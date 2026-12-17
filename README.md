@@ -83,7 +83,7 @@ To run DataCleanX Studio locally on your system:
 
 ```bash
 # Clone the repository
-git clone https://github.com/username/DataCleanX-Studio.git
+git clone https://github.com/engneeraziz997-hue/DataCleanX-Studio.git
 
 # Navigate into the project directory
 cd DataCleanX-Studio
