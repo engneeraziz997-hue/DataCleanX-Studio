@@ -1,18 +1,17 @@
-
 # ⚡ DataCleanX Studio
 
 <p align="center">
-  <b>منصة ذكية لتنظيف البيانات، وتحليلها، وإنشاء التصورات التفاعلية</b>
+  <b>An Intelligent Platform for Data Cleaning, Analysis, and Interactive Visualization</b>
 </p>
 
 <p align="center">
-  <a href="#-حول-المشروع">حول المشروع</a> •
-  <a href="#-البنية-التقنية-والتقنيات-المستخدمة">البنية التقنية</a> •
-  <a href="#-الميزات-الرئيسية">الميزات الرئيسية</a> •
-  <a href="#-التشغيل-السريع">التشغيل السريع</a> •
-  <a href="#-هيكل-المستودع">هيكل المستودع</a> •
-  <a href="#-الأمان-والأداء">الأمان والأداء</a> •
-  <a href="#-الرخصة">الرخصة</a>
+  <a href="#-about-the-project">About</a> •
+  <a href="#-technical-architecture--technology-stack">Technology Stack</a> •
+  <a href="#-key-features">Key Features</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-repository-structure">Repository Structure</a> •
+  <a href="#-security--performance">Security & Performance</a> •
+  <a href="#-license">License</a>
 </p>
 
 ![Python Version](https://img.shields.io/badge/Python-3.12%2B-blue?style=flat-square&logo=python&logoColor=white)
@@ -22,120 +21,166 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen?style=flat-square)
 
-</div>
+---
+
+## 💡 About the Project
+
+**DataCleanX Studio** is an open-source, high-performance workspace for data cleaning and analysis, designed for data analysts, engineers, researchers, and businesses.
+
+It provides an integrated interactive web interface for working with multiple data formats, including Excel (`.xlsx`, `.xls`), CSV, JSON, and Parquet.
+
+Users can perform common data preparation and analysis tasks through an intuitive interface, including:
+
+- One-click missing-value imputation.
+- Duplicate row detection and removal.
+- Text normalization and standardization.
+- Exploratory Data Analysis (EDA).
+- Feature engineering.
+- Interactive data visualization.
+- Exporting professionally formatted reports and datasets.
 
 ---
 
-## 💡 حول المشروع
+## 🛠️ Technical Architecture & Technology Stack
 
-**DataCleanX Studio** هو مساحة عمل مفتوحة المصدر عالية الأداء لتحليل البيانات وتنظيفها، صُممت لمحللي البيانات، والمهندسين، والباحثين، والشركات. 
+The application is built using modern open-source technologies for data processing, statistical analysis, and interactive visualization.
 
-يوفر واجهة ويب تفاعلية متكاملة للتعامل مع ملفات Excel (`xlsx`، `xls`)، و`CSV`، و`JSON`، و`Parquet`. يمكن للمستخدمين تنفيذ تعويض القيم المفقودة بنقرة واحدة، وإزالة التكرارات، وتوحيد النصوص، وإجراء التحليل الاستكشافي للبيانات (`EDA`)، وهندسة الخصائص، وتصدير التقارير المنسقة بشكل جميل.
-
----
-
-## 🛠️ البنية التقنية والتقنيات المستخدمة
-
-تم بناء التطبيق باستخدام تقنيات مفتوحة المصدر حديثة ومناسبة للإنتاج:
-
-| الفئة | التقنية | الوصف |
-| :--- | :--- | :--- |
-| **اللغة الأساسية** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | محرك معالجة البيانات والخوارزميات الأساسي |
-| **إطار واجهة الويب** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | إطار عمل ويب تفاعلي حديث بلغة Python |
-| **معالجة البيانات** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) | معالجة متجهة عالية الأداء للبيانات |
-| **الحوسبة الإحصائية** | ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) | اكتشاف القيم الشاذة، الاستيفاء، والتوزيعات |
-| **التصورات البيانية** | ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) | رسوم بيانية تفاعلية ثنائية وثلاثية الأبعاد ولوحات تنفيذية `2x2` |
-| **محركات Excel والملفات** | **OpenPyXL / XlsxWriter / SheetJS** | تنسيق ملفات Excel الأصلية، تعدد الأوراق، وتحليل الملفات |
-| **التنسيق والجماليات** | **Vanilla CSS3 / Glassmorphism** | نظام تصميم داكن مخصص مع خطوط Google (`Tajawal`) |
-| **الأمان والتخزين المؤقت** | **Streamlit Cache & Regex Engine** | تخزين مؤقت في الذاكرة عبر `@st.cache_data` وتعقيم حقن الصيغ |
+| Category | Technology | Description |
+|---|---|---|
+| **Core Language** | Python | Main data-processing engine and algorithm implementation. |
+| **Web Framework** | Streamlit | Interactive web application framework built with Python. |
+| **Data Processing** | Pandas / NumPy | Efficient, vectorized data manipulation and numerical computation. |
+| **Statistical Computing** | SciPy | Statistical operations, outlier detection, interpolation, and distributions. |
+| **Data Visualization** | Plotly / Chart.js | Interactive 2D and 3D charts, including executive dashboards with a 2×2 layout. |
+| **Excel & File Engines** | OpenPyXL / XlsxWriter / SheetJS | Excel file handling, formatting, multi-sheet support, and data processing. |
+| **UI & Styling** | Vanilla CSS3 / Glassmorphism | Custom dark-themed interface with Google Fonts integration using Tajawal. |
+| **Caching & Security** | Streamlit Cache / Regex Engine | In-memory caching through `@st.cache_data` and formula-injection mitigation. |
 
 ---
 
-## ✨ الميزات الرئيسية
+## ✨ Key Features
 
-### 🧩 1. مجموعة تنظيف البيانات وتعويض القيم
-- **التعويض الذكي التلقائي بنقرة واحدة**: ملء الخلايا الرقمية المفقودة تلقائياً بقيم الوسيط (`Median`) والنصوص الفئوية بالمنوال (`Mode`).
-- **التعويض حسب المجموعات (`Group-By Imputation`)**: تعويض القيم المفقودة في عمود مستهدف بناءً على إحصاءات المجموعات لعمود فئوي آخر.
-- **إزالة التكرارات**: اكتشاف وحذف الصفوف المكررة تماماً عبر كامل الأعمدة أو أعمدة محددة.
-- **توحيد النصوص**: إزالة المسافات الزائدة، ضبط حالة الأحرف، حذف الرموز الخاصة، والبحث والاستبدال عبر التعابير النمطية (`Regex`).
-- **معالجة القيم الشاذة**: اكتشاف القيم الشاذة باستخدام خوارزميات `IQR` أو `Z-score` مع إجراءات الاقتطاع (`Clipping`) أو الحذف.
+### 🧩 1. Data Cleaning & Missing-Value Imputation
 
-### 📊 2. الأثر البصري والمقارنة
-- **مخطط ما قبل وبعد التنظيف**: عرض تفصيل بصري مقارن لعدد الخلايا المفقودة قبل التنظيف وبعده.
-- **معاينة مزدوجة**: فحص البيانات الخام جنباً إلى جنب مع المخرجات بعد التنظيف.
+- **One-Click Automatic Imputation:** Automatically fills missing numerical values using the median and categorical values using the mode.
+- **Group-Based Imputation:** Fills missing values in a target column using group-level statistics derived from another categorical column.
+- **Duplicate Removal:** Detects and removes duplicate rows across all columns or selected columns.
+- **Text Normalization:** Removes extra whitespace, standardizes letter casing, removes special characters, and supports search-and-replace operations using regular expressions (`Regex`).
+- **Outlier Handling:** Detects outliers using the `IQR` or `Z-score` methods, with options for clipping or removing detected values.
 
-### 📈 3. رسوم بيانية ولوحات تفاعلية نابضة بالحياة
-- **5 سمات لونية عصرية**: تبديل فوري للسمات (`Vivid Neon`، `Cyberpunk`، `Sunset`، `Emerald`، `Midnight Galaxy`).
-- **لوحة تنفيذية `2x2`**: عرض تنفيذي متزامن من 4 مخططات (`Bar`، `Histogram`، `Donut`، `Box Plot`).
-- **أنواع متعددة من الرسوم البيانية**: أعمدة، خطي، مساحي، مبعثر، دائري/حلقي، شجري (`Treemap`)، شمسي (`Sunburst`)، مدرج تكراري، ومصفوفة تشتت (`SPLOM`).
+### 📊 2. Visual Impact & Before-and-After Comparison
 
-### ⚙️ 4. هندسة الخصائص والتحليل الاستكشافي
-- **الأعمدة المحسوبة**: تنفيذ العمليات الحسابية (الضرب، القسمة، الجمع، الطرح) بين الخصائص الرقمية.
-- **استخراج خصائص التاريخ والوقت**: استخراج السنة، الشهر، اليوم، يوم الأسبوع، والربع السنوي تلقائياً من حقول التاريخ.
-- **صحة البيانات والرؤى**: درجات جودة تلقائية، مصفوفة القيم المفقودة، خريطة الارتباط الحرارية (`Correlation Heatmap`)، والإحصاءات الوصفية.
+- **Before-and-After Cleaning Charts:** Visually compares the number of missing cells before and after data cleaning.
+- **Side-by-Side Data Preview:** Displays raw data alongside the cleaned output for convenient inspection and comparison.
+
+### 📈 3. Interactive Charts & Dynamic Dashboards
+
+- **Five Modern Color Themes:** Instantly switch between:
+  - `Vivid Neon`
+  - `Cyberpunk`
+  - `Sunset`
+  - `Emerald`
+  - `Midnight Galaxy`
+- **2×2 Executive Dashboard:** Displays four charts simultaneously:
+  - Bar Chart
+  - Histogram
+  - Donut Chart
+  - Box Plot
+- **Multiple Visualization Types:** Supports a wide range of interactive charts, including:
+  - Bar Charts
+  - Line Charts
+  - Area Charts
+  - Scatter Plots
+  - Pie and Donut Charts
+  - Treemaps
+  - Sunburst Charts
+  - Histograms
+  - Scatterplot Matrix (SPLOM)
+
+### ⚙️ 4. Feature Engineering & Exploratory Data Analysis
+
+- **Calculated Columns:** Creates new numerical features using arithmetic operations such as multiplication, division, addition, and subtraction.
+- **Date & Time Feature Extraction:** Automatically extracts year, month, day, day of the week, and quarter from date columns.
+- **Data Quality & Insights:** Provides automated data quality scores, missing-value matrices, correlation heatmaps, and descriptive statistics.
 
 ---
 
-## 💻 التشغيل السريع
+## 💻 Quick Start
 
-لتشغيل **DataCleanX Studio** محلياً على نظامك:
+Follow these steps to run **DataCleanX Studio** locally.
+
+### 1. Clone the Repository
 
 ```bash
-# استنساخ المستودع
-git clone [https://github.com/engneeraziz997-hue/DataCleanX-Studio.git](https://github.com/engneeraziz997-hue/DataCleanX-Studio.git)
-
-# الانتقال إلى مجلد المشروع
-cd DataCleanX-Studio
-
-# تثبيت التبعيات
-pip install -r requirements.txt
-
-# تشغيل التطبيق
-streamlit run app.py
-
+git clone https://github.com/engneeraziz997-hue/DataCleanX-Studio.git
 ```
 
-سيفتح التطبيق تلقائياً في المتصفح على العنوان `http://localhost:8501`.
+### 2. Navigate to the Project Directory
 
-### تطبيق ويب مستقل
+```bash
+cd DataCleanX-Studio
+```
 
-بدلاً من ذلك، يمكنك فتح ملف [`index.html`](index.html) مباشرة في أي متصفح ويب دون تثبيت أي حزم Python.
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+The application should open automatically in your browser at:
+
+```text
+http://localhost:8501
+```
+
+### Standalone Web Application
+
+Alternatively, you can open [`index.html`](index.html) directly in any modern web browser without installing Python packages.
 
 ---
 
-## 📁 هيكل المستودع
+## 📁 Repository Structure
 
 ```text
 DataCleanX-Studio/
-├── app.py                      # التطبيق الرئيسي لـ Streamlit
-├── index.html                  # تطبيق الويب المستقل
-├── requirements.txt            # تبعيات Python
-├── README.md                   # التوثيق العام
-├── sample_dataset.csv          # ملف بيانات CSV تجريبي
-├── sample_dataset.json         # ملف بيانات JSON تجريبي
+├── app.py                      # Main Streamlit application
+├── index.html                  # Standalone web application
+├── requirements.txt            # Python dependencies
+├── README.md                   # Project documentation
+├── sample_dataset.csv          # Sample CSV dataset
+├── sample_dataset.json         # Sample JSON dataset
 ├── .streamlit/
-│   └── config.toml             # إعدادات السمة الداكنة الحديثة
+│   └── config.toml             # Modern dark-theme configuration
 └── modules/
-    ├── __init__.py             # علامة حزمة Python
-    ├── sample_data.py          # مولّد البيانات التجريبية
-    ├── data_loader.py          # قارئ البيانات متعدد الصيغ ومعقّم الأمان
-    ├── cleaner.py              # تعويض القيم وهندسة الخصائص
-    ├── analyzer.py             # التحليل الاستكشافي والإحصاءات
-    ├── visualizer.py           # لوحات الألوان والتصورات التفاعلية
-    └── exporter.py             # مصدّر البيانات الثنائية المعقّم أمنياً
-
+    ├── __init__.py             # Python package initializer
+    ├── sample_data.py          # Sample data generator
+    ├── data_loader.py          # Multi-format data reader and security sanitization
+    ├── cleaner.py              # Missing-value imputation and feature engineering
+    ├── analyzer.py             # Exploratory analysis and statistical operations
+    ├── visualizer.py           # Color themes and interactive visualizations
+    └── exporter.py             # Security-sanitized data exporter
 ```
 
 ---
 
-## 🔒 الأمان والأداء
+## 🔒 Security & Performance
 
-* **الحماية من استنزاف الذاكرة (`Memory DoS Protection`)**: يفرض حداً أقصى لحجم الملف `50MB` لضمان استقرار الخادم.
-* **الحد من حقن الصيغ (`Formula Injection Mitigation`)**: يزيل المحارف الاستهلالية الضارة (`=`، `+`، `-`، `@`) عند التصدير.
-* **التخزين المؤقت للأداء**: يستخدم `@st.cache_data` لحساب الإحصاءات ومصفوفات الارتباط بسرعة فورية.
+DataCleanX Studio incorporates several measures intended to improve application stability and reduce common data-handling risks.
+
+- **Memory DoS Protection:** Enforces a maximum file upload size of `50 MB` to help protect server memory and maintain stability.
+- **Formula Injection Mitigation:** Removes potentially dangerous leading characters (`=`, `+`, `-`, `@`) during export to reduce spreadsheet formula-injection risks.
+- **Performance Caching:** Uses Streamlit's `@st.cache_data` to cache statistical calculations and correlation matrices, reducing repeated computation.
 
 ---
 
-## 📄 الرخصة
+## 📄 License
 
-يُوزّع هذا المشروع بموجب رخصة **MIT**. راجع ملف `LICENSE` لمزيد من المعلومات.
+This project is distributed under the **MIT License**.
+
+See the [`LICENSE`](LICENSE) file for more information.
